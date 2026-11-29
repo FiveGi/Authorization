@@ -6,7 +6,7 @@
 - **คำไทย:** การอนุญาตสิทธิ์
 - **ใจความ:** ระบบรู้แล้วว่าเราเป็นใคร ต่อมาคือตัดสินว่าเรา "ทำอะไรได้บ้าง"
 
-![แผนภาพ Authorization](authn-vs-authz.png)
+![แผนภาพ Authorization](https://fivegi.github.io/Authorization/authn-vs-authz.png)
 
 ## นิยามจาก CISSP Glossary
 
